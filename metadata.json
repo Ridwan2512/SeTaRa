@@ -1,0 +1,8 @@
+{
+  "name": "SeTaRa",
+  "description": "SeTaRa - Aplikasi pembelajaran inklusif, pendeteksi objek bertenaga AI, dan asisten suara interaktif untuk kesetaraan pendidikan disabilitas.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
